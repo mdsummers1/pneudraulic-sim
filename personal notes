@@ -1,0 +1,30 @@
+# the purpose of this program is to simulate and test various pneudraulic systems: Pistons, Accumulators, actuators, landing gear (big piston),
+# manifolds (end boss)
+
+numpy required for ndarray, random sim, basic linear algebra, shape manip, basic stats etc C level speed
+scipy required for more adv linear algebra, 
+what else is required for pistons?
+I need enough to solve ODEs
+I do not know how to solve ODEs on my own but I will figure it out
+IAW gemini: Numpy, scipy.integrate speciically solve_ivp(important due to coupled differential equations where pressure changes depending on piston
+	velocity and acceleration depends on pressure differences. solve_ivp handles stiff equations 
+	matplotlib for stroke position, chamber pressure spikes, velocity curves for testing and comparison
+	Streamlit or gradio for UI
+	Pandas for structured data science
+	scipy.signal not needed for pistons but might be needed later to test a PID loop to see how realistic transistor noise is handled
+	physics.py because of dydt
+	discrete time step loops would replace complex calculus. Read more on discrete math
+
+2-week ideal
+#the purpose of this program is to simulate hydraulic and pneumatic pressures of a HWIL 
+# system and continually test said pressures
+
+#What is required for pistons: 
+# Position=x *where 
+# Velocity=v *speed
+# Pressure=P^1 P^2 
+# Force=PxA *pressure force
+# Friction/Damping *-c x v
+# external load *weight
+
+#gemini says numpy, scipy.integrate.solve_ivp, matplotlib, pytest
