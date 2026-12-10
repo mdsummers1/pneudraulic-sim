@@ -56,43 +56,6 @@ pneudraulic-sim/
 
 ---
 
-## Quickstart
-
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com<your-username>/pneudraulic-sim.git
-   cd pneudraulic-sim
-   ```
-
-2. **Install dependencies:**
-   ```bash
-   pip install -r requirements.txt
-   ```
-
-3. **Run the baseline actuator simulation:**
-   ```bash
-   python src/simulate.py
-   ```
-
-4. **Run verification tests:**
-   ```bash
-   pytest
-   ```
-
----
-
-## Sample Telemetry & Trade Studies
-
-*(Add your generated Matplotlib plots here once Week 1 & Week 2 runs are complete)*
-
-| Test Case | Description | Key Metric |
-| :--- | :--- | :--- |
-| **Run 01** | Baseline step-input extension (uncompensated) | Peak pressure spike at end-of-stroke |
-| **Run 02** | Orifice diameter sweep (2mm vs. 4mm vs. 6mm) | Damping ratio & settling time comparison |
-| **Run 03** | Accumulator pre-charge integration | % reduction in peak transient pressure |
-
----
-
 ## Author
 
 Developed by an Applied Computer Science graduate and aerospace test/R&D technician focusing on flight software, hardware-in-the-loop (HIL) simulation, and test automation.
